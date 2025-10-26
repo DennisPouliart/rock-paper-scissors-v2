@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <main>
+        <h1>Rock | Paper | Scissors</h1>
+
+        <section class="scoreboard" aria-live="polite">
+            <div class="score">Player: <span id="playerScore">0</span></div>
+            <div class="score">Computer: <span id="computerScore">0</span></div>
+            <div class="score">Rounds: <span id="roundCount">0</span></div>
+        </section>
+
+        <section class="controls" role="group" aria-label="Choose rock, paper, or scissors">
+            <button class="choice" data-choice="rock">Rock</button>
+            <button class="choice" data-choice="paper">Paper</button>
+            <button class="choice" data-choice="scissors">Scissors</button>
+        </section>
+
+        <section class="results" aria-live="polite">
+            <p id="roundResult">Make your choice to start the game.</p>
+        </section>
+
+        <section class="actions">
+            <button id="resetBtn">Reset</button>
+        </section>
+
+        <footer>
+            <small>Best of 5 rounds. Built for The Odin Project practice.</small>
+        </footer>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
