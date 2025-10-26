@@ -1,0 +1,99 @@
+:root {
+    --bg: #0f172a;
+    --card: #1e293b;
+    --accent: #f83838;
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+  }
+  
+  * {
+    box-sizing: border-box;
+    font-family: system-ui, sans-serif;
+  }
+  
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--bg);
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+  }
+  
+  .container {
+    width: 100%;
+    max-width: 600px;
+    background: var(--card);
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  }
+  
+  h1 {
+    text-align: center;
+    color: var(--accent);
+    margin-bottom: 1.5rem;
+  }
+  
+  .scoreboard {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 1rem;
+    color: var(--muted);
+  }
+  
+  .controls {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+  
+  .choice {
+    background: transparent;
+    border: 2px solid var(--accent);
+    color: var(--text);
+    border-radius: 10px;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-size: 1rem;
+  }
+  
+  .choice:hover {
+    background: var(--accent);
+    color: var(--bg);
+  }
+  
+  .results {
+    text-align: center;
+    margin-bottom: 1rem;
+  }
+  
+  .actions {
+    text-align: center;
+  }
+  
+  #resetBtn {
+    background: transparent;
+    border: 1px solid var(--muted);
+    color: var(--muted);
+    border-radius: 8px;
+    padding: 0.4rem 1rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  
+  #resetBtn:hover {
+    background: var(--muted);
+    color: var(--bg);
+  }
+  
+  footer {
+    text-align: center;
+    color: var(--muted);
+    margin-top: 1rem;
+    font-size: 0.9rem;
+  }
